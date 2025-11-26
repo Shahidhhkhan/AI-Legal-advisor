@@ -1,0 +1,710 @@
+
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "ai-advisor": "AI Legal Advisor",
+    "lawyer-finder": "Find a Lawyer",
+    "legal-database": "Legal Database",
+    "court-directory": "Court Directory",
+    "form-generator": "Form Generator"
+  },
+  "landing": {
+    "title": "Your Guide to the Indian Legal System",
+    "subtitle": "Navigate legal processes with confidence. Court Guide provides AI-powered search, form generation, and access to legal resources.",
+    "cta_button": "Get started",
+    "features_title": "Features",
+    "features_subtitle": "Everything you need to understand and interact with the legal system.",
+    "feature_1_title": "AI-Powered Legal Lookup",
+    "feature_1_desc": "Ask legal questions in plain language and get summaries, relevant sections, and key points.",
+    "feature_2_title": "Legal Form Generator",
+    "feature_2_desc": "Automatically generate common legal documents like Vakalatnama and Bail Bonds.",
+    "feature_3_title": "Lawyer & Court Directory",
+    "feature_3_desc": "Find government lawyers and information about courts across India.",
+    "feature_4_title": "Comprehensive Legal Database",
+    "feature_4_desc": "Access information on IPC, CrPC, CPC and other legal codes.",
+    "final_cta_title": "Empower Yourself with Legal Knowledge",
+    "final_cta_subtitle": "Start using Court Guide today to simplify your legal journey.",
+    "footer_text": "Built to simplify your interaction with the Indian legal system."
+  },
+  "dashboard": {
+    "title": "Welcome to Court Guide",
+    "description": "Your all-in-one resource for navigating the Indian legal system."
+  },
+  "ai_advisor": {
+    "title": "AI Legal Advisor",
+    "description": "Ask a legal question and the AI will provide information based on Indian law.",
+    "label": "Your legal question",
+    "placeholder": "Search here...",
+    "search_button": "Ask Advisor",
+    "use_voice_button": "Use voice",
+    "error_title": "Error",
+    "error_description": "An error occurred while fetching legal information. Please try again.",
+    "recognition_error": "Speech recognition failed. Please try again.",
+    "results_title": "Legal Information",
+    "summary": "Summary",
+    "relevant_sections": "Relevant Sections",
+    "key_points": "Key Points",
+    "welcome_title": "Ask me anything about Indian Law",
+    "welcome_description": "I can help you understand legal topics. Type your question above to get started.",
+    "welcome_message_alt": "⚠️ Please ask questions related to court or legal help only — this app is made to assist with court matters."
+  },
+  "ai_advisor_responses": {
+    "murder": {
+      "keywords": ["murder"],
+      "applicable_laws": [
+        "IPC Section 300: Defines murder.",
+        "IPC Section 302: Specifies the punishment for murder (death penalty or life imprisonment)."
+      ],
+      "legal_actions": [
+        "Immediately report the incident to the nearest police station.",
+        "File a First Information Report (FIR).",
+        "Cooperate fully with the police investigation.",
+        "Engage a criminal defense lawyer to represent the accused or to assist the prosecution."
+      ],
+      "how_to_act": [
+        "Go to the police station having jurisdiction over the area where the crime occurred.",
+        "Provide a detailed account of the incident to the police officer on duty.",
+        "Ensure the FIR is registered and you receive a free copy of it."
+      ],
+      "required_documents": [
+        "Any form of identification for the person filing the report.",
+        "Any available evidence related to the crime (photographs, videos, etc.).",
+        "Post-mortem report (to be obtained by the police).",
+        "List of witnesses, if any."
+      ],
+      "legal_rights": [
+        "The accused has the right to be represented by a lawyer.",
+        "The accused is presumed innocent until proven guilty.",
+        "The victim's family has the right to participate in court proceedings and seek compensation."
+      ]
+    },
+    "theft": {
+      "keywords": ["theft", "shoplifting"],
+      "applicable_laws": [
+        "IPC Section 378: Defines theft.",
+        "IPC Section 379: Specifies the punishment for theft (imprisonment up to 3 years, a fine, or both)."
+      ],
+      "legal_actions": [
+        "File an FIR at the local police station immediately.",
+        "Provide a detailed list of the stolen items.",
+        "If the theft occurred in a public place with CCTV, request the footage."
+      ],
+      "how_to_act": [
+        "Visit the nearest police station.",
+        "Clearly state all the facts and details of the theft to the police officer.",
+        "Provide proof of ownership for the stolen items, if available."
+      ],
+      "required_documents": [
+        "A written complaint detailing the incident.",
+        "Proof of identity of the complainant.",
+        "Any proof of ownership or value for the stolen items (e.g., receipts)."
+      ],
+      "legal_rights": [
+        "You have the right to get a copy of the FIR for free.",
+        "You can follow up with the police on the status of the investigation.",
+        "If the police refuse to file an FIR, you can complain to a senior police officer or a magistrate."
+      ]
+    },
+    "robbery": {
+      "keywords": ["robbery", "roberry"],
+      "applicable_laws": [
+        "IPC Section 390: Defines Robbery. (Theft is 'robbery' if, in order to commit the theft, the offender voluntarily causes or attempts to cause death, hurt, or wrongful restraint).",
+        "IPC Section 392: Punishment for robbery (imprisonment up to 10 years and a fine)."
+      ],
+      "legal_actions": [
+        "Ensure your safety first. Then, report the incident to the police immediately by calling 112.",
+        "File an FIR at the nearest police station.",
+        "Provide a detailed description of the robber(s) and the incident.",
+        "List all items that were stolen."
+      ],
+      "how_to_act": [
+        "Go to the police station and give a clear account of the event.",
+        "If you were injured, seek medical help and obtain a medical report.",
+        "Cooperate with the police investigation."
+      ],
+      "required_documents": [
+        "A written complaint for the FIR.",
+        "Proof of identity.",
+        "Medical report if you were injured.",
+        "Any proof of ownership for the stolen items."
+      ],
+      "legal_rights": [
+        "You have the right to file an FIR and receive a copy for free.",
+        "You have the right to be treated with sensitivity by the police.",
+        "You can seek compensation under victim compensation schemes."
+      ]
+    },
+    "bail": {
+      "keywords": ["bail"],
+      "applicable_laws": [
+        "Code of Criminal Procedure (CrPC), 1973 - Sections 436 to 439 govern the provisions of bail.",
+        "Section 436: Bail in bailable offenses (a matter of right).",
+        "Section 437: Bail in non-bailable offenses (discretion of the court).",
+        "Section 438: Anticipatory bail (in anticipation of arrest).",
+        "Section 439: Special powers of High Court or Court of Session regarding bail."
+      ],
+      "legal_actions": [
+        "Determine if the offense is bailable or non-bailable.",
+        "Engage a lawyer to file a bail application in the appropriate court.",
+        "For bailable offenses, bail can be granted at the police station itself.",
+        "For non-bailable offenses, the application is filed in the Magistrate's court, Sessions Court, or High Court."
+      ],
+      "how_to_act": [
+        "The lawyer will draft a bail application.",
+        "The application is filed in the court with jurisdiction over the case.",
+        "The lawyer argues the case for bail before the judge, who will then decide whether to grant it and on what conditions."
+      ],
+      "required_documents": [
+        "Copy of the FIR.",
+        "Vakalatnama (authorizing the lawyer).",
+        "Identity proof of the accused.",
+        "Documents for surety (e.g., property papers, if required by the court)."
+      ],
+      "legal_rights": [
+        "In a bailable offense, bail is a right, not a privilege.",
+        "The accused has the right to be represented by a lawyer throughout the bail process.",
+        "The court cannot impose unreasonable conditions for bail."
+      ]
+    },
+    "assault": {
+      "keywords": ["assault", "fight"],
+      "applicable_laws": [
+        "IPC Section 351: Defines assault.",
+        "IPC Section 352: Punishment for assault or criminal force otherwise than on grave provocation.",
+        "IPC Sections 323-326: Cover causing hurt and grievous hurt, with varying degrees of punishment.",
+        "IPC Sections 353-358: Cover aggravated forms of assault (e.g., against a public servant)."
+      ],
+      "legal_actions": [
+        "If you are in immediate danger, call the police emergency number (112).",
+        "Seek medical attention if you are injured and get a medical report (Medico-Legal Certificate).",
+        "File an FIR at the nearest police station."
+      ],
+      "how_to_act": [
+        "Go to the police station and describe the incident in detail.",
+        "Provide the medical report to the police as evidence of injury.",
+        "Provide names and details of any witnesses."
+      ],
+      "required_documents": [
+        "Written complaint.",
+        "Medical-Legal Certificate (MLC) from a government hospital if injured.",
+        "Photographs of injuries, if any.",
+        "Contact information of any witnesses."
+      ],
+      "legal_rights": [
+        "You have the right to file an FIR.",
+        "You have the right to protection from further harm.",
+        "You can file a private complaint before a magistrate if the police do not take action."
+      ]
+    },
+    "defamation": {
+      "keywords": ["defamation"],
+      "applicable_laws": [
+        "IPC Section 499: Defines defamation (making or publishing any imputation concerning any person intending to harm their reputation).",
+        "IPC Section 500: Punishment for defamation (simple imprisonment up to 2 years, or with a fine, or with both).",
+        "It can also be a civil wrong, where you can sue for damages."
+      ],
+      "legal_actions": [
+        "Send a legal notice to the person who made the defamatory statements, demanding a public apology and retraction.",
+        "If the notice is not complied with, you can file a criminal complaint under IPC Section 500.",
+        "Alternatively, you can file a civil suit for damages in a civil court."
+      ],
+      "how_to_act": [
+        "Consult a lawyer to draft and send a strong legal notice.",
+        "To file a criminal case, the complaint is filed before a Magistrate.",
+        "To file a civil case, a plaint is filed in the appropriate civil court with jurisdiction."
+      ],
+      "required_documents": [
+        "Proof of the defamatory statement (e.g., newspaper clipping, social media screenshot, audio/video recording).",
+        "Copy of the legal notice sent and the reply, if any.",
+        "Evidence showing the harm to your reputation."
+      ],
+      "legal_rights": [
+        "You have a right to protect your reputation.",
+        "You have the right to seek both criminal and civil remedies.",
+        "Truth is a defense in defamation cases, if the statement was made for the public good."
+      ]
+    },
+    "rape": {
+      "keywords": ["rape"],
+      "applicable_laws": [
+        "IPC Section 375: Defines the act of rape.",
+        "IPC Section 376: Specifies punishments for rape, with different sub-sections for different circumstances (e.g., 376-A, 376-B, 376-D).",
+        "Criminal Law (Amendment) Act, 2013 (Nirbhaya Act) introduced stricter penalties.",
+        "Section 166A of IPC: Makes it a punishable offense for a public servant to refuse to record any information given about a cognizable offense like rape."
+      ],
+      "legal_actions": [
+        "Go to a safe place immediately and confide in someone you trust.",
+        "Seek immediate medical attention from a registered hospital.",
+        "Go to the nearest police station to file a First Information Report (FIR). Do not delay.",
+        "Give a detailed statement to the police."
+      ],
+      "how_to_act": [
+        "The victim has the right to file a 'Zero FIR' at any police station, regardless of jurisdiction. The police will then transfer it to the appropriate station.",
+        "The statement should be recorded by a female police officer.",
+        "The victim can request the presence of a lawyer, family member, or social worker while giving the statement.",
+        "Do not change or wash clothes worn during the incident as they are crucial evidence."
+      ],
+      "required_documents": [
+        "Medico-Legal Certificate (MLC) from the hospital. This is a critical piece of evidence and the examination should not be delayed.",
+        "The FIR copy (the victim is entitled to a free copy).",
+        "Any other physical evidence (e.g., clothes, digital evidence like messages or call records)."
+      ],
+      "legal_rights": [
+        "Right to file a Zero FIR.",
+        "Right to confidentiality. The identity of the victim cannot be revealed by the police or media.",
+        "Right to free medical treatment at any government or private hospital.",
+        "Right to free legal aid from the Legal Services Authority.",
+        "Right to have the trial held in-camera and to not be cross-examined in an intimidating manner."
+      ]
+    },
+    "cybercrime": {
+      "keywords": ["cyber", "cybercrime", "online harassment", "cyberstalking"],
+      "applicable_laws": [
+        "Information Technology (IT) Act, 2000: The primary law dealing with cybercrime and electronic commerce.",
+        "Relevant IPC Sections: Depending on the crime, sections for cheating (420), forgery (465), defamation (499), etc., may apply.",
+        "Examples: Hacking (Section 66), Identity Theft (Section 66C), Online Harassment (Section 66A - though struck down, other sections apply), Phishing."
+      ],
+      "legal_actions": [
+        "Immediately file a complaint on the National Cyber Crime Reporting Portal.",
+        "Alternatively, you can file a complaint at the nearest police station, which will have a specialized cyber cell.",
+        "Report the issue to the concerned platform (e.g., social media site, bank) to block the user/transaction."
+      ],
+      "how_to_act": [
+        "Visit www.cybercrime.gov.in and select 'File a Complaint'. Follow the on-screen instructions.",
+        "Provide a detailed description of the incident, including dates, times, and any financial loss.",
+        "If reporting to a police station, ask to be directed to the Cyber Crime Cell."
+      ],
+      "required_documents": [
+        "Preserve all evidence: Screenshots of profiles, messages, emails, or defamatory posts.",
+        "Save relevant URLs of websites or social media profiles.",
+        "Keep bank transaction details or statements if there is a financial fraud.",
+        "Any other digital proof related to the incident."
+      ],
+      "legal_rights": [
+        "You have the right to report any kind of cybercrime.",
+        "You have the right to confidentiality, especially in cases of online harassment or stalking.",
+        "Banks are required to have a clear policy on liability in case of fraudulent transactions if reported promptly."
+      ]
+    },
+    "kidnapping": {
+      "keywords": ["kidnap"],
+      "applicable_laws": [
+        "IPC Section 359: Defines Kidnapping.",
+        "IPC Section 360: Kidnapping from India.",
+        "IPC Section 361: Kidnapping from lawful guardianship.",
+        "IPC Section 363: Punishment for kidnapping (imprisonment up to 7 years and a fine)."
+      ],
+      "legal_actions": [
+        "Immediately file a Missing Person's Report which will be converted to an FIR at the nearest police station.",
+        "Provide a detailed description of the person who has been kidnapped, including physical attributes, clothing, and a recent photograph.",
+        "Inform the police of the last seen location and time, and any suspected individuals.",
+        "If you receive any ransom demands, inform the police immediately and do not act on your own."
+      ],
+      "how_to_act": [
+        "Go to the police station with jurisdiction over the area where the person was last seen.",
+        "Provide all information calmly and clearly to the duty officer.",
+        "If the police are unresponsive, contact a senior police officer (like the Superintendent of Police) or a lawyer."
+      ],
+      "required_documents": [
+        "A recent, clear photograph of the kidnapped person.",
+        "Proof of identity of the person filing the report.",
+        "Any proof of identity of the kidnapped person (Aadhaar card, school ID, etc.).",
+        "Any evidence related to the kidnapping, such as ransom notes, call recordings, or CCTV footage."
+      ],
+      "legal_rights": [
+        "You have the right to file a 'Zero FIR' at any police station, irrespective of jurisdiction.",
+        "You are entitled to receive a copy of the FIR for free.",
+        "You have the right to be kept informed about the progress of the investigation.",
+        "The police are obligated to take immediate action in cases of kidnapping, especially if the victim is a minor."
+      ]
+    },
+    "fraud": {
+      "keywords": ["fraud", "cheating"],
+      "applicable_laws": [
+        "IPC Section 415: Defines Cheating.",
+        "IPC Section 420: Punishment for Cheating and dishonestly inducing delivery of property (imprisonment up to 7 years and a fine).",
+        "Information Technology (IT) Act, 2000, if the fraud is online."
+      ],
+      "legal_actions": [
+        "Gather all evidence of the fraud (e.g., emails, messages, documents, transaction records).",
+        "File a complaint with the police or, if it's a cyber fraud, on the National Cyber Crime Reporting Portal (cybercrime.gov.in).",
+        "If the fraud involves a bank, inform the bank immediately to block transactions."
+      ],
+      "how_to_act": [
+        "Draft a detailed complaint with a clear timeline of events.",
+        "Submit the complaint along with all documentary evidence to the police or online portal.",
+        "Keep a copy of the complaint acknowledgement."
+      ],
+      "required_documents": [
+        "A detailed written complaint.",
+        "Digital evidence (screenshots, emails, etc.).",
+        "Bank statements or transaction details.",
+        "Copies of any fake documents or communications received."
+      ],
+      "legal_rights": [
+        "You have the right to file a criminal complaint against the person who committed the fraud.",
+        "You can also file a civil suit to recover the money you have lost.",
+        "You have the right to a timely investigation by the police."
+      ]
+    },
+    "money_laundering": {
+      "keywords": ["money laundering"],
+      "applicable_laws": [
+        "The Prevention of Money-Laundering Act, 2002 (PMLA): This is the primary law in India to prevent money laundering.",
+        "Section 3 of PMLA: Defines the offence of money-laundering.",
+        "Section 4 of PMLA: Specifies the punishment for money-laundering (rigorous imprisonment for a term which shall not be less than three years but which may extend to seven years and shall also be liable to fine).",
+        "The Directorate of Enforcement (ED) is the main agency responsible for investigating cases under PMLA."
+      ],
+      "legal_actions": [
+        "If you have credible information about money laundering, you can report it to the Directorate of Enforcement (ED) or the Financial Intelligence Unit - India (FIU-IND).",
+        "If you are a victim of a crime that generated the illicit funds (known as a 'predicate offence'), you must file an FIR for that specific crime.",
+        "Consult a lawyer specializing in financial or criminal law to understand the complexities and to guide you on how to proceed, especially if you are indirectly involved or implicated."
+      ],
+      "how_to_act": [
+        "To report to the ED, you can approach one of their zonal or sub-zonal offices. Contact information is available on their official website.",
+        "To report to FIU-IND, you can use their official reporting channels, often detailed on their website.",
+        "A formal complaint should be written, providing as much detail as possible about the suspicious transactions, individuals involved, and how the money might be illicit.",
+        "Do not engage directly with the individuals suspected of money laundering as it can be dangerous."
+      ],
+      "required_documents": [
+        "Any documentary evidence you have: bank statements, transaction details, property documents, company records, or any communication that supports your claim.",
+        "A detailed written complaint or information note.",
+        "Your proof of identity (if you are filing a formal complaint). However, provisions for whistle-blower protection may exist.",
+        "Details of the predicate offence, if known (e.g., FIR copy of a corruption or drug trafficking case)."
+      ],
+      "legal_rights": [
+        "As a citizen, you have the right to report financial crimes to the appropriate authorities.",
+        "If you are a whistle-blower, there are protections under various laws (like The Whistle Blowers Protection Act, 2014), although their implementation can be complex.",
+        "If you are accused under PMLA, you have the right to legal representation and to be presumed innocent until proven guilty, though bail conditions under PMLA are very stringent."
+      ]
+    },
+    "drug_offence": {
+      "keywords": ["drug", "narcotics"],
+      "applicable_laws": [
+        "The Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985: The primary law for drug-related offenses.",
+        "Section 20: Punishment for cannabis-related offenses (possession, cultivation, etc.).",
+        "Section 21: Punishment for manufactured drugs.",
+        "Section 27: Punishment for consumption of drugs.",
+        "Punishment varies based on the quantity of the drug (small, commercial, or intermediate)."
+      ],
+      "legal_actions": [
+        "If you witness drug trafficking, report it to the police or the Narcotics Control Bureau (NCB).",
+        "If you are falsely implicated, immediately engage a lawyer experienced in NDPS cases.",
+        "Do not sign any blank papers or confessions under pressure.",
+        "If arrested, you must be produced before a Magistrate within 24 hours."
+      ],
+      "how_to_act": [
+        "Contact the local police or the NCB. The NCB has zonal offices across India.",
+        "Provide specific information, if possible, such as location, persons involved, and type of drug.",
+        "An FIR will be registered, and an investigation will follow.",
+        "Bail in NDPS cases, especially involving commercial quantities, is very difficult to obtain."
+      ],
+      "required_documents": [
+        "A detailed complaint with all known facts.",
+        "Any physical evidence, photographs, or communication records related to the offense.",
+        "If you are the accused, your lawyer will require the FIR copy and all other documents provided by the police."
+      ],
+      "legal_rights": [
+        "The accused has the right to a fair and speedy trial.",
+        "The accused has the right to be represented by a lawyer of their choice.",
+        "Searches and seizures must be conducted following the strict procedures laid down in the NDPS Act.",
+        "An accused person has the right to remain silent and not incriminate themselves."
+      ]
+    },
+    "corruption": {
+      "keywords": ["corruption", "bribe"],
+      "applicable_laws": [
+        "The Prevention of Corruption Act, 1988: The primary law targeting corruption in public offices.",
+        "Section 7: Offence relating to public servant being bribed.",
+        "Section 13: Criminal misconduct by a public servant.",
+        "The Central Vigilance Commission (CVC) is the apex integrity institution in India."
+      ],
+      "legal_actions": [
+        "If a public servant demands a bribe, do not give in. Plan to report the matter.",
+        "File a complaint with the appropriate anti-corruption agency.",
+        "Agencies include the Central Bureau of Investigation (CBI) for central government employees, or the state's Anti-Corruption Bureau (ACB) / Vigilance Department for state government employees.",
+        "You can also file a complaint with the Central Vigilance Commission (CVC)."
+      ],
+      "how_to_act": [
+        "To file a complaint with the CBI or state ACB, you can visit their nearest office. They may set up a trap to catch the official red-handed.",
+        "For the CVC, complaints can be lodged online through their portal or via post.",
+        "Provide a detailed account of the demand, including the official's name, department, purpose of the bribe, and date/time of demand.",
+        "Do not try to conduct a sting operation on your own."
+      ],
+      "required_documents": [
+        "A written, signed complaint.",
+        "Any evidence of the demand for a bribe (e.g., audio/video recordings, messages). Be careful about the legality of recording conversations in your state.",
+        "Documents related to the official work for which the bribe was demanded.",
+        "Your identity and contact details (though you can request to remain anonymous, it may affect the investigation)."
+      ],
+      "legal_rights": [
+        "You have the right to report corruption without fear.",
+        "The Whistle Blowers Protection Act, 2014, provides a mechanism for protecting the identity of complainants.",
+        "You have the right to a fair investigation of your complaint.",
+        "Public servants are not allowed to ask for bribes for doing their official duty."
+      ]
+    },
+    "weapon_offence": {
+      "keywords": ["weapon", "arms"],
+      "applicable_laws": [
+        "The Arms Act, 1959: Regulates the acquisition, possession, and carrying of firearms and other arms.",
+        "Indian Penal Code (IPC), 1860: Sections like 144 (Joining unlawful assembly armed with a deadly weapon) and 398 (Attempt to commit robbery or dacoity when armed with deadly weapon) can apply.",
+        "Punishments under the Arms Act vary from 6 months to life imprisonment depending on the type of weapon and offense."
+      ],
+      "legal_actions": [
+        "If you see someone illegally possessing or brandishing a weapon, immediately inform the police.",
+        "Do not confront the person yourself. Your safety is the priority.",
+        "File an FIR at the nearest police station.",
+        "Provide a detailed description of the person, the weapon, and the incident."
+      ],
+      "how_to_act": [
+        "Call the Police Control Room (112) to report the incident immediately.",
+        "Go to the nearest police station to provide a formal complaint.",
+        "Give as many details as possible, such as the location, time, and nature of the weapon (e.g., pistol, knife, sword).",
+        "If you know the person, provide their details to the police."
+      ],
+      "required_documents": [
+        "A written complaint for the FIR.",
+        "Your proof of identity.",
+        "Any evidence you might have, such as CCTV footage from the area, photographs, or videos (without putting yourself in danger).",
+        "Contact details of any other witnesses to the incident."
+      ],
+      "legal_rights": [
+        "You have the right to report a crime and to be protected by the law.",
+        "You are entitled to a copy of the FIR you file.",
+        "If arrested for an arms-related offense, the accused has the right to legal representation and to be presented before a magistrate within 24 hours.",
+        "The police must follow a strict procedure for search and seizure of any weapon."
+      ]
+    },
+    "child_marriage": {
+      "keywords": ["child marriage"],
+      "applicable_laws": [
+        "The Prohibition of Child Marriage Act, 2006 (PCMA): This is the main law that makes child marriage illegal.",
+        "Section 9: Punishment for male adult marrying a child (rigorous imprisonment up to 2 years or fine up to Rs. 1 lakh, or both).",
+        "Section 10: Punishment for performing, conducting or directing child marriage (rigorous imprisonment up to 2 years and fine up to Rs. 1 lakh). This includes parents, guardians, and priests.",
+        "Section 11: Punishment for promoting or permitting child marriage (rigorous imprisonment up to 2 years and fine up to Rs. 1 lakh)."
+      ],
+      "legal_actions": [
+        "Report the matter to the police by calling 112 or visiting the nearest police station.",
+        "Contact the Childline India Foundation by calling 1098, a dedicated helpline for children in distress.",
+        "Inform the District Magistrate, Child Marriage Prohibition Officer, or a local NGO working on child rights."
+      ],
+      "how_to_act": [
+        "Provide as much detail as possible: names and addresses of the families, the child's age (if known), and the planned date/location of the marriage.",
+        "You can file a complaint anonymously to protect your identity.",
+        "The Child Marriage Prohibition Officer has the power to stop the marriage and ensure the safety of the child."
+      ],
+      "required_documents": [
+        "A formal written complaint if reporting at a police station.",
+        "Any proof of the child's age (like a birth certificate or school record), if available.",
+        "Any evidence of the planned marriage (like an invitation card), if available."
+      ],
+      "legal_rights": [
+        "Any person can report a child marriage.",
+        "A child marriage is voidable at the option of the child who was married off. The petition can be filed in court anytime before completing two years of attaining majority (i.e., before turning 20).",
+        "The child from such a marriage is considered legitimate.",
+        "The girl child has a right to maintenance and residence from the adult male partner until her remarriage."
+      ]
+    },
+    "default": {
+      "keywords": [],
+      "applicable_laws": [],
+      "legal_actions": ["Please ask a legal or court-related query."],
+      "how_to_act": [],
+      "required_documents": [],
+      "legal_rights": []
+    }
+  },
+  "law_of_the_day": {
+    "title": "Law of the Day"
+  },
+  "lawyer_finder": {
+    "title": "Find a Government Lawyer",
+    "description": "Search for government-appointed lawyers in your area.",
+    "search_placeholder": "Search by name, city, state, or specialization...",
+    "no_results": "No lawyers found matching your search.",
+    "view_on_map": "View on Map",
+    "lawyers": {
+      "1": { "name": "Adv. Priya Sharma", "specialization": "Criminal Law", "address": "MCC B Block", "city": "Davangere", "state": "Karnataka" },
+      "2": { "name": "Adv. Rajesh Kumar", "specialization": "Civil Law, Family Law", "address": "Tis Hazari Courts", "city": "Delhi", "state": "Delhi" },
+      "3": { "name": "Adv. Anjali Singh", "specialization": "Corporate Law", "address": "High Court Premises", "city": "Bengaluru", "state": "Karnataka" },
+      "4": { "name": "Adv. Vikram Reddy", "specialization": "Public Interest Litigation (PIL)", "address": "City Civil Court", "city": "Hyderabad", "state": "Telangana" },
+      "5": { "name": "Adv. Sneha Iyer", "specialization": "Cyber Law", "address": "High Court Building", "city": "Chennai", "state": "Tamil Nadu" },
+      "6": { "name": "Adv. Amit Desai", "specialization": "Land and Property Law", "address": "District Court Campus", "city": "Ahmedabad", "state": "Gujarat" },
+      "7": { "name": "Adv. Neha Banerjee", "specialization": "Family Law", "address": "Alipore Court", "city": "Kolkata", "state": "West Bengal" },
+      "8": { "name": "Adv. Sumit Patil", "specialization": "Labor and Employment Law", "address": "Shivajinagar Court", "city": "Pune", "state": "Maharashtra" },
+      "9": { "name": "Adv. Meera Gupta", "specialization": "Criminal Law", "address": "Karkardooma Courts", "city": "Delhi", "state": "Delhi" },
+      "10": { "name": "Adv. Arun Kumar", "specialization": "Civil Law", "address": "Mayo Hall", "city": "Bengaluru", "state": "Karnataka" },
+      "11": { "name": "Adv. Prakash Gowda", "specialization": "Civil Law", "address": "P.J. Extension", "city": "Davangere", "state": "Karnataka" }
+    }
+  },
+  "legal_database": {
+    "title": "Legal Database",
+    "description": "Access a comprehensive database of Indian legal sections (IPC, CrPC, CPC).",
+    "search_placeholder": "Search by keyword or section number...",
+    "full_code_title": "Looking for the full legal code?",
+    "full_code_description": "For a complete and official repository of all central and state acts, visit the India Code website.",
+    "full_code_intro": "The India Code website is the official digital law library of the Government of India. Here’s how it can help you:",
+    "point_1": "Find any central or state law (Acts) in one place.",
+    "point_2": "Search for specific laws using keywords or act numbers.",
+    "point_3": "Download the complete and up-to-date text of any law for free.",
+    "visit_website": "Visit Website"
+  },
+  "form_generator": {
+    "title": "AI Form Generator",
+    "card_description": "Describe the legal form you need, and the AI will generate it for you.",
+    "label": "Form Description",
+    "placeholder": "e.g., 'General Power of Attorney', 'Bail Bond', 'Affidavit'",
+    "button_text": "Generate Form",
+    "result_description": "Review the generated form below. You can download it as a PDF.",
+    "download_pdf": "Download PDF",
+    "description": "Generate common legal forms with the help of AI."
+  },
+  "court_directory": {
+    "title": "Court Directory",
+    "description": "Find court information, including names, types, states, districts, and addresses.",
+    "card_title": "Courts in India",
+    "col_name": "Court Name",
+    "col_type": "Type",
+    "col_state": "State",
+    "col_address": "Address",
+    "col_website": "Website",
+    "visit_website": "Visit Website",
+    "high_courts": "High Courts",
+    "district_courts": "District Courts",
+    "court_types": {
+      "supreme": "Supreme Court",
+      "high": "High Court",
+      "district": "District Court"
+    },
+    "courts": {
+      "1": { "name": "Supreme Court of India", "state": "Delhi", "address": "Tilak Marg, New Delhi, Delhi 110001" },
+      "2": { "name": "Allahabad High Court", "state": "Uttar Pradesh", "address": "Nyaya Marg, Prayagraj, Uttar Pradesh 211001" },
+      "3": { "name": "Andhra Pradesh High Court", "state": "Andhra Pradesh", "address": "Nelapadu, Amaravati, Andhra Pradesh 522237" },
+      "4": { "name": "Bombay High Court", "state": "Maharashtra", "address": "Fort, Mumbai, Maharashtra 400032" },
+      "5": { "name": "Calcutta High Court", "state": "West Bengal", "address": "3, Esplanade Row W, B.B.D. Bagh, Kolkata, West Bengal 700001" },
+      "6": { "name": "Chhattisgarh High Court", "state": "Chhattisgarh", "address": "Bodri, Bilaspur, Chhattisgarh 495221" },
+      "7": { "name": "Delhi High Court", "state": "Delhi", "address": "Sher Shah Rd, New Delhi, Delhi 110503" },
+      "8": { "name": "Gauhati High Court", "state": "Assam", "address": "MG Road, Latasil, Guwahati, Assam 781001" },
+      "9": { "name": "Gujarat High Court", "state": "Gujarat", "address": "Sola, Ahmedabad, Gujarat 380060" },
+      "10": { "name": "Himachal Pradesh High Court", "state": "Himachal Pradesh", "address": "The Mall, Shimla, Himachal Pradesh 171001" },
+      "11": { "name": "High Court of J&K and Ladakh", "state": "Jammu & Kashmir", "address": "Srinagar / Jammu" },
+      "12": { "name": "Jharkhand High Court", "state": "Jharkhand", "address": "Dhurwa, Ranchi, Jharkhand 834004" },
+      "13": { "name": "Karnataka High Court", "state": "Karnataka", "address": "Opp. Vidhana Soudha, Ambedkar Veedhi, Bengaluru, Karnataka 560001" },
+      "14": { "name": "Kerala High Court", "state": "Kerala", "address": "High Ct Rd, Marine Drive, Kochi, Kerala 682031" },
+      "15": { "name": "Madhya Pradesh High Court", "state": "Madhya Pradesh", "address": "South Civil Lines, Jabalpur, Madhya Pradesh 482001" },
+      "16": { "name": "Madras High Court", "state": "Tamil Nadu", "address": "High Ct Rd, Parry's Corner, George Town, Chennai, Tamil Nadu 600104" },
+      "17": { "name": "Manipur High Court", "state": "Manipur", "address": "Mantripukhri, Imphal, Manipur 795002" },
+      "18": { "name": "Meghalaya High Court", "state": "Meghalaya", "address": "M.G. Road, Shillong, Meghalaya 793001" },
+      "19": { "name": "Orissa High Court", "state": "Odisha", "address": "Cantonment Road, Cuttack, Odisha 753002" },
+      "20": { "name": "Patna High Court", "state": "Bihar", "address": "Jawaharlal Nehru Marg, Patna, Bihar 800001" },
+      "21": { "name": "Punjab and Haryana High Court", "state": "Punjab/Haryana", "address": "Capitol Complex, Sector 1, Chandigarh, 160001" },
+      "22": { "name": "Rajasthan High Court", "state": "Rajasthan", "address": "Jodhpur / Jaipur" },
+      "23": { "name": "Sikkim High Court", "state": "Sikkim", "address": "Cherry, Gangtok, Sikkim 737101" },
+      "24": { "name": "Telangana High Court", "state": "Telangana", "address": "Madina, Ghansi Bazaar, Hyderabad, Telangana 500066" },
+      "25": { "name": "Tripura High Court", "state": "Tripura", "address": "Capital Complex, Agartala, Tripura 799010" },
+      "26": { "name": "Uttarakhand High Court", "state": "Uttarakhand", "address": "Mallital, Nainital, Uttarakhand 263002" },
+      "101": { "name": "Adilabad", "state": "Telangana", "address": "Adilabad, Telangana" },
+      "102": { "name": "Agra", "state": "Uttar Pradesh", "address": "Agra, Uttar Pradesh" },
+      "103": { "name": "Ahmedabad", "state": "Gujarat", "address": "Bhadra, Ahmedabad" },
+      "104": { "name": "Ahmednagar", "state": "Maharashtra", "address": "Ahmednagar, Maharashtra" },
+      "105": { "name": "Aizawl", "state": "Mizoram", "address": "Aizawl, Mizoram" },
+      "106": { "name": "Ajmer", "state": "Rajasthan", "address": "Ajmer, Rajasthan" },
+      "107": { "name": "Akola", "state": "Maharashtra", "address": "Akola, Maharashtra" },
+      "108": { "name": "Alappuzha", "state": "Kerala", "address": "Alappuzha, Kerala" },
+      "109": { "name": "Aligarh", "state": "Uttar Pradesh", "address": "Aligarh, Uttar Pradesh" },
+      "110": { "name": "Allahabad", "state": "Uttar Pradesh", "address": "Allahabad, Uttar Pradesh" },
+      "111": { "name": "Amravati", "state": "Maharashtra", "address": "Amravati, Maharashtra" },
+      "112": { "name": "Amritsar", "state": "Punjab", "address": "Amritsar, Punjab" },
+      "113": { "name": "Anantapur", "state": "Andhra Pradesh", "address": "Anantapur, Andhra Pradesh" },
+      "114": { "name": "Aurangabad", "state": "Maharashtra", "address": "Aurangabad, Maharashtra" },
+      "115": { "name": "Ballari", "state": "Karnataka", "address": "Ballari, Karnataka" },
+      "116": { "name": "Bengaluru Rural", "state": "Karnataka", "address": "Bengaluru, Karnataka" },
+      "117": { "name": "Bengaluru Urban", "state": "Karnataka", "address": "Bengaluru, Karnataka" },
+      "118": { "name": "Bareilly", "state": "Uttar Pradesh", "address": "Bareilly, Uttar Pradesh" },
+      "119": { "name": "Belagavi", "state": "Karnataka", "address": "Belagavi, Karnataka" },
+      "120": { "name": "Bhopal", "state": "Madhya Pradesh", "address": "Bhopal, Madhya Pradesh" },
+      "121": { "name": "Bhubaneswar", "state": "Odisha", "address": "Bhubaneswar, Odisha" },
+      "122": { "name": "Bidar", "state": "Karnataka", "address": "Bidar, Karnataka" },
+      "123": { "name": "Bikaner", "state": "Rajasthan", "address": "Bikaner, Rajasthan" },
+      "124": { "name": "Bilaspur", "state": "Chhattisgarh", "address": "Bilaspur, Chhattisgarh" },
+      "125": { "name": "Chandigarh", "state": "Chandigarh", "address": "Sector 43, Chandigarh" },
+      "126": { "name": "Chennai", "state": "Tamil Nadu", "address": "Allikulam, Moore Market Complex, Chennai" },
+      "127": { "name": "Chittoor", "state": "Andhra Pradesh", "address": "Chittoor, Andhra Pradesh" },
+      "128": { "name": "Coimbatore", "state": "Tamil Nadu", "address": "Coimbatore, Tamil Nadu" },
+      "129": { "name": "Cuttack", "state": "Odisha", "address": "Cuttack, Odisha" },
+      "130": { "name": "Dehradun", "state": "Uttarakhand", "address": "Dehradun, Uttarakhand" },
+      "131": { "name": "Delhi", "state": "Delhi", "address": "Tis Hazari, Delhi" },
+      "132": { "name": "Dhanbad", "state": "Jharkhand", "address": "Dhanbad, Jharkhand" },
+      "133": { "name": "Dharwad", "state": "Karnataka", "address": "Dharwad, Karnataka" },
+      "134": { "name": "Ernakulam", "state": "Kerala", "address": "Ernakulam, Kerala" },
+      "135": { "name": "Faridabad", "state": "Haryana", "address": "Faridabad, Haryana" },
+      "136": { "name": "Gautam Buddha Nagar", "state": "Uttar Pradesh", "address": "Noida, Uttar Pradesh" },
+      "137": { "name": "Ghaziabad", "state": "Uttar Pradesh", "address": "Ghaziabad, Uttar Pradesh" },
+      "138": { "name": "Guntur", "state": "Andhra Pradesh", "address": "Guntur, Andhra Pradesh" },
+      "139": { "name": "Gurugram", "state": "Haryana", "address": "Gurugram, Haryana" },
+      "140": { "name": "Guwahati", "state": "Assam", "address": "Guwahati, Assam" },
+      "141": { "name": "Gwalior", "state": "Madhya Pradesh", "address": "Gwalior, Madhya Pradesh" },
+      "142": { "name": "Hyderabad", "state": "Telangana", "address": "Nampally, Hyderabad" },
+      "143": { "name": "Indore", "state": "Madhya Pradesh", "address": "Indore, Madhya Pradesh" },
+      "144": { "name": "Jabalpur", "state": "Madhya Pradesh", "address": "Jabalpur, Madhya Pradesh" },
+      "145": { "name": "Jaipur", "state": "Rajasthan", "address": "Collectorate, Jaipur" },
+      "146": { "name": "Jalandhar", "state": "Punjab", "address": "Jalandhar, Punjab" },
+      "147": { "name": "Jammu", "state": "Jammu and Kashmir", "address": "Jammu" },
+      "148": { "name": "Jamshedpur", "state": "Jharkhand", "address": "Jamshedpur, Jharkhand" },
+      "149": { "name": "Jodhpur", "state": "Rajasthan", "address": "Jodhpur, Rajasthan" },
+      "150": { "name": "Kalaburagi", "state": "Karnataka", "address": "Kalaburagi, Karnataka" },
+      "151": { "name": "Kanpur Nagar", "state": "Uttar Pradesh", "address": "Kanpur, Uttar Pradesh" },
+      "152": { "name": "Kolkata", "state": "West Bengal", "address": "Bankshall St, B.B.D. Bagh, Kolkata" },
+      "153": { "name": "Kozhikode", "state": "Kerala", "address": "Kozhikode, Kerala" },
+      "154": { "name": "Krishna", "state": "Andhra Pradesh", "address": "Machilipatnam, Andhra Pradesh" },
+      "155": { "name": "Lucknow", "state": "Uttar Pradesh", "address": "Kaisarbagh, Lucknow" },
+      "156": { "name": "Ludhiana", "state": "Punjab", "address": "Ludhiana, Punjab" },
+      "157": { "name": "Madurai", "state": "Tamil Nadu", "address": "Madurai, Tamil Nadu" },
+      "158": { "name": "Mangaluru", "state": "Karnataka", "address": "Mangaluru, Karnataka" },
+      "159": { "name": "Meerut", "state": "Uttar Pradesh", "address": "Meerut, Uttar Pradesh" },
+      "160": { "name": "Mumbai", "state": "Maharashtra", "address": "Fort, Mumbai" },
+      "161": { "name": "Mysuru", "state": "Karnataka", "address": "Mysuru, Karnataka" },
+      "162": { "name": "Nagpur", "state": "Maharashtra", "address": "Nagpur, Maharashtra" },
+      "163": { "name": "Nashik", "state": "Maharashtra", "address": "Nashik, Maharashtra" },
+      "164": { "name": "Patna", "state": "Bihar", "address": "Civil Court, Patna" },
+      "165": { "name": "Pune", "state": "Maharashtra", "address": "Shivajinagar, Pune" },
+      "166": { "name": "Raipur", "state": "Chhattisgarh", "address": "Raipur, Chhattisgarh" },
+      "167": { "name": "Rajkot", "state": "Gujarat", "address": "Rajkot, Gujarat" },
+      "168": { "name": "Ranchi", "state": "Jharkhand", "address": "Kutchery Road, Ranchi" },
+      "169": { "name": "Salem", "state": "Tamil Nadu", "address": "Salem, Tamil Nadu" },
+      "170": { "name": "Shivamogga", "state": "Karnataka", "address": "Shivamogga, Karnataka" },
+      "171": { "name": "Srinagar", "state": "Jammu and Kashmir", "address": "Srinagar" },
+      "172": { "name": "Surat", "state": "Gujarat", "address": "Surat, Gujarat" },
+      "173": { "name": "Thane", "state": "Maharashtra", "address": "Thane, Maharashtra" },
+      "174": { "name": "Thiruvananthapuram", "state": "Kerala", "address": "Vanchiyoor, Thiruvananthapuram" },
+      "175": { "name": "Thrissur", "state": "Kerala", "address": "Thrissur, Kerala" },
+      "176": { "name": "Tiruchirappalli", "state": "Tamil Nadu", "address": "Tiruchirappalli, Tamil Nadu" },
+      "177": { "name": "Tumakuru", "state": "Karnataka", "address": "Tumakuru, Karnataka" },
+      "178": { "name": "Udaipur", "state": "Rajasthan", "address": "Udaipur, Rajasthan" },
+      "179": { "name": "Udupi", "state": "Karnataka", "address": "Udupi, Karnataka" },
+      "180": { "name": "Vadodara", "state": "Gujarat", "address": "Vadodara, Gujarat" },
+      "181": { "name": "Varanasi", "state": "Uttar Pradesh", "address": "Varanasi, Uttar Pradesh" },
+      "182": { "name": "Vijayapura", "state": "Karnataka", "address": "Vijayapura, Karnataka" },
+      "183": { "name": "Visakhapatnam", "state": "Andhra Pradesh", "address": "Visakhapatnam, Andhra Pradesh" },
+      "184": { "name": "Warangal", "state": "Telangana", "address": "Warangal, Telangana" },
+      "185": { "name": "Davangere", "state": "Karnataka", "address": "Davangere, Karnataka" },
+      "186": { "name": "Haveri", "state": "Karnataka", "address": "Haveri, Karnataka" },
+      "187": { "name": "Uttara Kannada", "state": "Karnataka", "address": "Karwar, Karnataka" },
+      "188": { "name": "North Goa", "state": "Goa", "address": "Panaji, Goa" },
+      "189": { "name": "South Goa", "state": "Goa", "address": "Margao, Goa" }
+    }
+  },
+  "user_menu": {
+    "label_normal": "User",
+    "email": "user@example.com",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "languages": {
+    "english": "English",
+    "hindi": "Hindi",
+    "kannada": "Kannada"
+  }
+}
